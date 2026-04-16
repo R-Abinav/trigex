@@ -1,0 +1,15 @@
+[package]
+name = "trigex"
+version = "0.1.0"
+edition = "2021"
+description = "extract minimal trigger tokens from regexes for use as nids pre-filters"
+
+[[bin]]
+name = "trigex"
+path = "src/main.rs"
+
+[dependencies]
+regex-syntax = "0.8"
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+rand = "0.8"

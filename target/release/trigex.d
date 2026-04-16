@@ -1,0 +1,1 @@
+/Users/abinav/Desktop/course-work/nsd-project/trigex/target/release/trigex: /Users/abinav/Desktop/course-work/nsd-project/trigex/src/extractor.rs /Users/abinav/Desktop/course-work/nsd-project/trigex/src/main.rs /Users/abinav/Desktop/course-work/nsd-project/trigex/src/types.rs /Users/abinav/Desktop/course-work/nsd-project/trigex/src/verify.rs
